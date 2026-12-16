@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-mc-bgm/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-mc-bgm/",
-  "status": "planned"
+  "status": "ready"
 }
